@@ -9,4 +9,4 @@ localStorage.setItemI("name", "Anthony");
 
 let username = localStorage.getItem("name");
 
-// Delection of localstorage 
+// Delection of  an item on localstorage 
